@@ -1,0 +1,15 @@
+#!/bin/bash
+
+run() {
+    echo "\$ $*"
+    "$@"
+    echo
+}
+
+echo "===== OS LAB 1: SYSTEM INFORMATION ====="
+echo
+run uname -a
+run whoami
+run uptime
+run df -h
+run free -h
