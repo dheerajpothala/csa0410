@@ -1,0 +1,12 @@
+#!/bin/bash
+echo "===== SYSTEM INFORMATION ====="
+echo "Host: $(hostname)  User: $(whoami)  Kernel: $(uname -r)"
+uptime -p
+echo -e "\n===== CPU ====="
+top -bn1 | grep "Cpu(s)"
+echo -e "\n===== MEMORY ====="
+free -h
+echo -e "\n===== DISK ====="
+df -h /
+echo -e "\n===== TOP 5 PROCESSES ====="
+ps -eo pid,comm,%cpu,%mem --sort=-%mem | head -n 6
